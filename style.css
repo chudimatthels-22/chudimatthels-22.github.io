@@ -111,11 +111,14 @@ h2 {
 }
 
 .project-img {
-  height: 160px;
-  background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+  height: 180px;
   border-radius: 6px;
   margin-bottom: 1rem;
 }
+
+.img1 { background: linear-gradient(135deg, #1e3a5f, #0f1c2e); }
+.img2 { background: linear-gradient(135deg, #3d2b1f, #1a120b); }
+.img3 { background: linear-gradient(135deg, #2c3e2f, #1a241c); }
 
 .about p, .contact p {
   max-width: 600px;
@@ -131,13 +134,7 @@ footer {
 }
 
 @media (max-width: 768px) {
-  nav {
-    padding: 1rem 5%;
-  }
-  .nav-links {
-    display: none;
-  }
-  section {
-    padding: 4rem 5%;
-  }
+  nav { padding: 1rem 5%; }
+  .nav-links { display: none; }
+  section { padding: 4rem 5%; }
 }
